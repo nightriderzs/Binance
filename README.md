@@ -1,0 +1,2 @@
+# Binance
+Simulate Binance Trades
